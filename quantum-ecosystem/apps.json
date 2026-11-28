@@ -5,13 +5,13 @@
       "id": "quantum-marketplace",
       "name": "Quantum Marketplace",
       "description": "Use your QPoints to redeem gift cards, gaming products, subscriptions, mobile services and physical products.",
-      "status": "available",
-      "visible": true,
+      "status": "unavailable",
+      "visible": false,
       "display_order": 100,
       "icon_url": "",
       "stores": {
         "google_play": "",
-        "amazon_appstore": "https://www.amazon.com/gp/product/B0HFQMCSQ6",
+        "amazon_appstore": "",
         "apkpure": ""
       }
     }
