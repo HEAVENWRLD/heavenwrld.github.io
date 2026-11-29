@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="Terms of Service for applications and services published by QuantumSoftwares.">
+  <meta name="robots" content="index,follow">
+  <title>Terms of Service — QuantumSoftwares</title>
+  <style>
+    :root {
+      --bg: #080d1b; --panel: rgba(15,24,45,.82); --text: #edf4ff;
+      --muted: #a8b7ce; --line: rgba(161,187,228,.16);
+      --cyan: #62e8f2; --purple: #b69cff; --link: #91f0f6;
+      --shadow: 0 24px 70px rgba(0,0,0,.28); --radius: 24px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 92px; }
+    body {
+      margin: 0; color: var(--text);
+      background: radial-gradient(ellipse at 12% 0%, rgba(46,188,219,.13), transparent 32rem),
+        radial-gradient(ellipse at 92% 10%, rgba(145,105,255,.16), transparent 34rem), var(--bg);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.72; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility;
+    }
+    a { color: var(--link); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+    a:hover { color: #fff; }
+    a:focus-visible { outline: 3px solid var(--cyan); outline-offset: 3px; border-radius: 5px; }
+    .topbar { position: sticky; top: 0; z-index: 10; border-bottom: 1px solid var(--line); background: rgba(8,13,27,.8); backdrop-filter: blur(18px); }
+    .nav { max-width: 1160px; margin: 0 auto; padding: 15px 24px; display: flex; align-items: center; justify-content: space-between; gap: 18px; }
+    .brand { display: inline-flex; gap: 11px; align-items: center; color: var(--text); text-decoration: none; font-weight: 800; letter-spacing: .11em; font-size: .84rem; }
+    .brand-mark { width: 35px; height: 35px; display: grid; place-items: center; border-radius: 12px; border: 1px solid rgba(98,232,242,.6); color: var(--cyan); background: linear-gradient(145deg, rgba(98,232,242,.15), rgba(182,156,255,.12)); font-weight: 900; }
+    .nav-links { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; }
+    .nav-link { font-size: .91rem; color: var(--muted); text-decoration: none; }
+    .nav-link:hover { color: var(--text); }
+    .wrap { max-width: 1160px; margin: 0 auto; padding: 42px 24px 78px; }
+    .hero { position: relative; overflow: hidden; padding: clamp(28px,5vw,58px); border: 1px solid rgba(98,232,242,.22); border-radius: 30px; background: linear-gradient(135deg, rgba(17,31,56,.96), rgba(18,22,47,.88)); box-shadow: var(--shadow); }
+    .hero:after { content: ""; position: absolute; width: 260px; height: 260px; border-radius: 50%; right: -80px; top: -110px; border: 1px solid rgba(98,232,242,.22); box-shadow: 0 0 0 24px rgba(98,232,242,.025), 0 0 0 52px rgba(182,156,255,.025); pointer-events: none; }
+    .eyebrow { color: var(--cyan); font-size: .74rem; font-weight: 800; letter-spacing: .18em; text-transform: uppercase; }
+    h1 { margin: 13px 0 14px; max-width: 760px; font-size: clamp(2.4rem,6vw,4.45rem); line-height: 1.04; letter-spacing: -.055em; }
+    .hero p { max-width: 760px; margin: 0; color: #c0cee2; font-size: clamp(1rem,2vw,1.13rem); }
+    .meta-row { margin-top: 26px; display: flex; align-items: center; flex-wrap: wrap; gap: 10px; }
+    .pill { display: inline-flex; align-items: center; gap: 8px; padding: 8px 12px; border: 1px solid var(--line); border-radius: 999px; color: #dce9fb; background: rgba(7,14,29,.38); font-size: .82rem; }
+    .pill-dot { width: 7px; height: 7px; background: var(--cyan); border-radius: 50%; box-shadow: 0 0 12px rgba(98,232,242,.75); }
+    .intro-grid { display: grid; grid-template-columns: minmax(0,1fr) 280px; gap: 22px; margin-top: 24px; align-items: start; }
+    .card { border: 1px solid var(--line); border-radius: var(--radius); background: var(--panel); box-shadow: 0 12px 40px rgba(0,0,0,.12); }
+    .notice { padding: 23px 25px; }
+    .notice-heading { display: flex; gap: 12px; align-items: flex-start; }
+    .notice-icon { flex: 0 0 38px; height: 38px; border-radius: 13px; display: grid; place-items: center; color: var(--cyan); background: rgba(98,232,242,.1); border: 1px solid rgba(98,232,242,.2); font-weight: 900; }
+    .notice h2, .toc h2 { margin: 0 0 6px; font-size: 1.08rem; letter-spacing: -.015em; }
+    .notice p { margin: 0; color: var(--muted); font-size: .94rem; }
+    .toc { padding: 21px; }
+    .toc h2 { margin-bottom: 12px; }
+    .toc ol { margin: 0; padding-left: 21px; color: var(--muted); font-size: .9rem; }
+    .toc li { padding: 4px 0; }
+    .toc a { color: #c6d4e9; text-decoration: none; }
+    .toc a:hover { color: var(--cyan); }
+    .content-grid { display: grid; grid-template-columns: minmax(0,1fr) 280px; gap: 22px; align-items: start; margin-top: 24px; }
+    main { min-width: 0; }
+    .section { padding: clamp(22px,3.5vw,34px); margin-bottom: 16px; border: 1px solid var(--line); border-radius: var(--radius); background: rgba(14,22,41,.76); }
+    .section-head { display: flex; gap: 14px; align-items: flex-start; margin-bottom: 17px; }
+    .number { flex: 0 0 38px; height: 38px; display: grid; place-items: center; border-radius: 12px; color: var(--cyan); background: rgba(98,232,242,.08); border: 1px solid rgba(98,232,242,.22); font-size: .86rem; font-weight: 800; }
+    h2 { margin: 0; font-size: clamp(1.25rem,2.5vw,1.65rem); line-height: 1.28; letter-spacing: -.03em; }
+    h3 { margin: 22px 0 7px; font-size: 1.03rem; color: #e6efff; }
+    p { margin: 0 0 13px; color: #c0cde0; }
+    p:last-child { margin-bottom: 0; }
+    ul { padding-left: 22px; margin: 10px 0 15px; color: #c0cde0; }
+    li { padding: 3px 0 3px 3px; }
+    strong { color: #f3f7ff; font-weight: 700; }
+    .subcard { margin: 15px 0; padding: 16px 18px; border-radius: 16px; background: rgba(98,232,242,.055); border: 1px solid rgba(98,232,242,.13); }
+    .subcard p { font-size: .94rem; }
+    aside .side-card { position: sticky; top: 86px; padding: 21px; }
+    .side-card h2 { font-size: 1.05rem; margin-bottom: 11px; }
+    .side-card p { font-size: .9rem; }
+    .side-card .contact-link { display: block; margin-top: 10px; overflow-wrap: anywhere; font-weight: 700; }
+    .last-note { color: #92a4be; font-size: .86rem; }
+    footer { border-top: 1px solid var(--line); margin-top: 28px; padding-top: 26px; display: flex; gap: 18px; flex-wrap: wrap; align-items: center; justify-content: space-between; color: #8192ac; font-size: .86rem; }
+    footer a { color: #aebed4; text-decoration: none; }
+    .footer-links { display: flex; gap: 16px; flex-wrap: wrap; }
+    @media (max-width:860px) { .intro-grid,.content-grid { grid-template-columns: 1fr; } .toc { order: -1; } aside .side-card { position: static; } }
+    @media (max-width:560px) { .nav { padding: 12px 17px; } .wrap { padding: 22px 14px 48px; } .hero { border-radius: 23px; } .toc ol { columns: 1; } .section { border-radius: 20px; } .nav-links { gap: 10px; } }
+    @media (prefers-reduced-motion:reduce) { html { scroll-behavior: auto; } * { animation: none !important; transition: none !important; } }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <nav class="nav" aria-label="Main navigation">
+      <a class="brand" href="/" aria-label="Quantum Tools home">
+        <span class="brand-mark" aria-hidden="true">Q</span>
+        <span>QUANTUM TOOLS</span>
+      </a>
+      <div class="nav-links">
+        <a class="nav-link" href="/">Developer website</a>
+        <a class="nav-link" href="/privacy-policy.html">Privacy Policy</a>
+      </div>
+    </nav>
+  </header>
+
+  <div class="wrap">
+    <section class="hero" aria-labelledby="page-title">
+      <div class="eyebrow">Terms · Fair use · Responsibility</div>
+      <h1 id="page-title">Terms of Service</h1>
+      <p>These Terms of Service explain the rules that apply when you use mobile applications and related services published by QuantumSoftwares, including Quantum Rewards. App-specific terms or notices may add to these terms for a particular product.</p>
+      <div class="meta-row">
+        <span class="pill"><span class="pill-dot" aria-hidden="true"></span> Terms of Service</span>
+        <span class="pill">Last updated: 30 November 2026</span>
+      </div>
+    </section>
+
+    <div class="intro-grid">
+      <section class="card notice" aria-labelledby="scope-heading">
+        <div class="notice-heading">
+          <div class="notice-icon" aria-hidden="true">i</div>
+          <div>
+            <h2 id="scope-heading">Please read these terms</h2>
+            <p>By installing, accessing or using an app or service covered by these terms, you agree to follow them. If you do not agree, do not use the relevant app or service. Mandatory rights under applicable consumer-protection law are not waived.</p>
+          </div>
+        </div>
+      </section>
+      <nav class="card toc" aria-label="On this page">
+        <h2>On this page</h2>
+        <ol>
+          <li><a href="#scope">Scope and agreement</a></li>
+          <li><a href="#eligibility">Eligibility and accounts</a></li>
+          <li><a href="#use">Acceptable use</a></li>
+          <li><a href="#apps">Apps and features</a></li>
+          <li><a href="#third-parties">Third-party services</a></li>
+          <li><a href="#rewards">QPoints and rewards</a></li>
+          <li><a href="#content">Your content and feedback</a></li>
+          <li><a href="#ownership">Intellectual property</a></li>
+          <li><a href="#availability">Availability and changes</a></li>
+          <li><a href="#disclaimers">Disclaimers and liability</a></li>
+          <li><a href="#termination">Suspension and termination</a></li>
+          <li><a href="#general">General terms and contact</a></li>
+        </ol>
+      </nav>
+    </div>
+
+    <div class="content-grid">
+      <main>
+        <section class="section" id="scope">
+          <div class="section-head"><span class="number">01</span><h2>Scope and agreement</h2></div>
+          <p>These Terms of Service apply to websites, mobile applications and related services developed, published or maintained by QuantumSoftwares (collectively, the “Services”), unless a product provides separate terms that expressly replace or supplement them. In these terms, “QuantumSoftwares,” “we,” “us” and “our” refer to the publisher of the relevant Service. “You” means the individual using it.</p>
+          <p>By accessing or using a Service, you agree to these terms and to any applicable app-store rules, product-specific notices and feature terms presented to you. If a product-specific term conflicts with this general document, the more specific term applies to that product or feature to the extent of the conflict.</p>
+        </section>
+
+        <section class="section" id="eligibility">
+          <div class="section-head"><span class="number">02</span><h2>Eligibility and accounts</h2></div>
+          <p>You may use a Service only if you can legally agree to these terms and meet the age, country and other eligibility requirements shown for that Service. Some features or partner activities may have additional age or location restrictions. Do not use a feature if you do not meet its stated requirements.</p>
+          <p>Where a Service uses an account or an identity provided by another application, you are responsible for keeping your sign-in credentials and device access secure, providing accurate information when requested, and promptly addressing suspicious or unauthorized use. You must not impersonate another person or create accounts to evade a restriction.</p>
+        </section>
+
+        <section class="section" id="use">
+          <div class="section-head"><span class="number">03</span><h2>Acceptable use</h2></div>
+          <p>You agree to use the Services lawfully and in a way that does not harm other users, our systems or third parties. You must not:</p>
+          <ul>
+            <li>use bots, scripts, exploits, fake clicks, device farms or other automated or deceptive methods to manipulate app activity, advertising, offers or rewards;</li>
+            <li>interfere with, disrupt, overload, probe or attempt unauthorized access to a Service, account, API, server or network;</li>
+            <li>reverse engineer, decompile or bypass technical protections except where applicable law expressly permits it;</li>
+            <li>upload or distribute unlawful, infringing, malicious, abusive or misleading content; or</li>
+            <li>use a Service to violate another person's rights or any applicable law, regulation or platform policy.</li>
+          </ul>
+          <p>We may investigate activity that appears to violate these rules and take proportionate action to protect users and the Services.</p>
+        </section>
+
+        <section class="section" id="apps">
+          <div class="section-head"><span class="number">04</span><h2>Apps and features</h2></div>
+          <p>Each app may provide different tools, content, permissions and features. Some features require an internet connection, device permissions, a compatible device, an account, or access to an external provider. You choose whether to grant optional permissions; a feature that depends on a permission may not work when that permission is denied.</p>
+          <p>You are responsible for reviewing the description, prompts and requirements shown before using a feature. Do not rely on an app as a substitute for professional advice or as the sole place to store important information unless the app expressly says it is designed for that purpose.</p>
+        </section>
+
+        <section class="section" id="third-parties">
+          <div class="section-head"><span class="number">05</span><h2>Third-party services and content</h2></div>
+          <p>Some features use services, content, advertisements, offerwalls, payment tools, media platforms, analytics or infrastructure operated by independent third parties. Those providers may have separate terms, privacy notices, eligibility requirements and support processes. Their services are not controlled by QuantumSoftwares, and your use of them may be subject to their terms.</p>
+          <p>We do not guarantee that third-party content, campaigns, advertisements or services will always be available, accurate or suitable. A link or integration does not mean that we endorse every statement or product offered by that third party.</p>
+        </section>
+
+        <section class="section" id="rewards">
+          <div class="section-head"><span class="number">06</span><h2>QPoints and rewards in Quantum Rewards</h2></div>
+          <p>This section applies when you use Quantum Rewards. QPoints (“QP”) are account-bound virtual loyalty points used only for benefits that the app expressly shows as available. QP are not cash, currency, cryptocurrency, a bank deposit, an investment or a transferable payment instrument. They have no cash value, cannot be withdrawn for cash, and cannot be sold, gifted or transferred to another person.</p>
+          <p>Reward activities may be supplied by independent advertising or offerwall partners. A displayed activity, completion screen or estimated reward does not guarantee credit. QP are credited only when the required activity is successfully attributed and verified through the relevant provider and rewards systems. Verification may take time. Invalid, duplicate, cancelled, refunded, reversed or otherwise unconfirmed activity may be rejected, held, adjusted or reversed.</p>
+          <p>Only benefits expressly marked as available in Quantum Rewards may be used with QP. Preview, locked or unavailable items are not redeemable. We may change available activities, reward amounts, eligibility conditions and supported benefits, subject to applicable law. Ordinary browsing or video playback does not earn QP unless a separate eligible reward activity is clearly presented and successfully verified.</p>
+          <p>Where access to rewards depends on a linked Nexora account or another identity provider, the applicable account, authorization and platform rules also apply. Disconnecting an app may stop future access to account features.</p>
+        </section>
+
+        <section class="section" id="content">
+          <div class="section-head"><span class="number">07</span><h2>Your content and feedback</h2></div>
+          <p>You retain rights you hold in content that you create or provide. You are responsible for ensuring that you have the rights and permissions needed to submit that content and to let the Service process it for the feature you choose.</p>
+          <p>When you submit content to a Service, you grant us and the service providers used to operate that feature the limited rights reasonably needed to host, transmit, process and display the content for the purpose you requested, maintain security, and provide the Service. This does not transfer ownership of your content to us.</p>
+          <p>If you send suggestions or feedback, we may use them to improve our Services without an obligation to compensate you, provided we do not disclose your personal information contrary to our Privacy Policy or applicable law.</p>
+        </section>
+
+        <section class="section" id="ownership">
+          <div class="section-head"><span class="number">08</span><h2>Intellectual property</h2></div>
+          <p>The Services and their software, design, branding, text, graphics and other materials are owned by QuantumSoftwares or its licensors and are protected by applicable intellectual-property laws. We grant you a limited, personal, non-exclusive, non-transferable and revocable license to use the relevant app or Service for its intended purpose, subject to these terms.</p>
+          <p>You may not copy, sell, sublicense, distribute or create derivative works from our materials except where we have given permission or applicable law allows it. Third-party names, logos and content remain the property of their respective owners.</p>
+        </section>
+
+        <section class="section" id="availability">
+          <div class="section-head"><span class="number">09</span><h2>Availability and changes</h2></div>
+          <p>We may update, improve, pause, restrict or discontinue all or part of a Service, including a feature or integration, to maintain security, comply with law, respond to a provider change or improve the user experience. We will use reasonable efforts to provide notice where a change materially affects a feature and notice is practical or required by law.</p>
+          <p>We do not promise that a Service will be uninterrupted, error-free or available on every device, network or in every country. You are responsible for compatible devices, connectivity and any carrier or data charges associated with use.</p>
+        </section>
+
+        <section class="section" id="disclaimers">
+          <div class="section-head"><span class="number">10</span><h2>Disclaimers and limitation of liability</h2></div>
+          <p>To the extent permitted by applicable law, the Services are provided on an “as available” basis. We make no promise that every feature, result, offer, advertisement or third-party service will meet your expectations or remain available. Nothing in these terms excludes a warranty or right that cannot lawfully be excluded.</p>
+          <p>To the extent permitted by law, QuantumSoftwares will not be liable for indirect, incidental, special or consequential loss, loss of profits, loss of data, or loss arising from third-party services or events outside our reasonable control. Where liability cannot be excluded, it is limited only to the extent the law allows. These terms do not limit liability for fraud, deliberate misconduct, or any other liability that cannot legally be limited.</p>
+        </section>
+
+        <section class="section" id="termination">
+          <div class="section-head"><span class="number">11</span><h2>Suspension and termination</h2></div>
+          <p>You may stop using a Service at any time and may uninstall an app through your device's normal controls. Where an account or connected identity is used, you may also need to use that account provider's controls to revoke access.</p>
+          <p>We may suspend or restrict access where reasonably necessary to address suspected fraud, security risks, unlawful activity, a material breach of these terms, a provider requirement or a legal obligation. Where appropriate and practical, we will provide information about the reason and any available way to resolve the restriction.</p>
+          <p>Ending your use of a Service does not automatically delete records that must be retained for security, transaction reconciliation, dispute handling or legal compliance, as described in the Privacy Policy.</p>
+        </section>
+
+        <section class="section" id="general">
+          <div class="section-head"><span class="number">12</span><h2>General terms and contact</h2></div>
+          <p>If a provision of these terms is found unenforceable, the remaining provisions will continue to apply to the extent permitted by law. If we do not enforce a provision immediately, that does not mean we have waived it. You may not transfer your rights under these terms without our prior written permission.</p>
+          <p>These terms are interpreted subject to applicable law and any mandatory consumer protections that apply where you live. We may update this document as our apps, services or legal requirements change. The “Last updated” date above shows the latest published version. Continued use after an updated version takes effect means you accept the updated terms to the extent permitted by law.</p>
+          <p>For questions about these terms or a QuantumSoftwares app, contact us at <a href="mailto:quantumsoftwares9@gmail.com">quantumsoftwares9@gmail.com</a>. Include the app name and enough detail for us to understand your request; do not send passwords or other secrets.</p>
+          <p class="last-note">These terms provide general information for publisher services. An app may display additional terms, notices or rules for a particular feature. Please read those notices before using the relevant feature.</p>
+        </section>
+      </main>
+
+      <aside>
+        <div class="card side-card">
+          <h2>Need help?</h2>
+          <p>For questions about these terms, account access or an app feature, contact QuantumSoftwares support.</p>
+          <a class="contact-link" href="mailto:quantumsoftwares9@gmail.com">quantumsoftwares9@gmail.com</a>
+          <a class="contact-link" href="/">Developer website ↗</a>
+          <div style="height:1px;background:var(--line);margin:20px 0"></div>
+          <h2>Related policy</h2>
+          <p>Read how information may be handled across our apps and services.</p>
+          <a class="contact-link" href="/privacy-policy.html">Privacy Policy ↗</a>
+        </div>
+      </aside>
+    </div>
+
+    <footer>
+      <span>© 2026 QuantumSoftwares · Mobile software</span>
+      <div class="footer-links">
+        <a href="/">Home</a>
+        <a href="/privacy-policy.html">Privacy Policy</a>
+        <a href="mailto:quantumsoftwares9@gmail.com">Contact</a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
