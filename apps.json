@@ -31,9 +31,9 @@
   },
   {
     "id": "quantum-music",
-    "name": "Quantum Music",
+    "name": "Qube Player",
     "category": "MUSIC · MEDIA",
-    "description": "A streamlined music utility designed around a fast, clean and modern listening experience.",
+    "description": "A streamlined music player designed around a fast, clean and modern listening experience.",
     "icon": "Music app Icon.png",
     "status": "Available",
     "features": [
@@ -53,46 +53,37 @@
         "available": true
       },
       {
-        "name": "APK",
-        "available": false,
-        "note": "Not available yet"
+        "name": "APKPure",
+        "url": "https://apkpure.com/p/com.quantum.musicPlayerandDownloader",
+        "available": true
       }
     ]
   },
   {
     "id": "nexora-launcher",
-    "name": "Nexora Launcher",
-    "category": "PERSONALIZATION · ANDROID",
-    "description": "A customizable Android launcher with an adaptive app arc, universal search, a device Command Centre, dynamic wallpapers and themes, Dual Apps, Private Space, and NEXORA Keyboard.",
+    "name": "Nexora Hub",
+    "category": "NEXORA ECOSYSTEM · ANDROID",
+    "description": "The central Nexora Hub for accessing the Nexora ecosystem. This Amazon release is the Hub app, not the full Nexora Launcher.",
     "icon": "assets/apps/nexora-launcher-icon.webp",
-    "featureGraphic": "assets/apps/nexora-launcher-feature.webp",
-    "status": "Coming Soon",
-    "features": [
-      "Adaptive App Arc",
-      "Universal Search",
-      "Device Command Centre",
-      "Dual Apps & Private Space",
-      "Dynamic Themes",
-      "NEXORA Keyboard"
-    ],
+    "status": "Available",
     "stores": [
       {
         "name": "Google Play",
         "available": false,
-        "note": "Official store link pending"
+        "note": "Not available yet"
       },
       {
         "name": "Amazon",
-        "available": false,
-        "note": "Official store link pending"
+        "url": "https://www.amazon.com/dp/product/B0HTX3SVGX",
+        "available": true
       },
       {
         "name": "APK",
         "available": false,
-        "note": "Official download link pending"
+        "note": "Official APK download link pending"
       }
     ],
-    "downloadNote": "Official download links will be added once the store listings are live."
+    "downloadNote": "The Amazon listing is for Nexora Hub, not the full Nexora Launcher."
   },
   {
     "id": "quantum-rewards",
