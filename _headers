@@ -2,3 +2,11 @@
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
   Permissions-Policy: camera=(), microphone=(), geolocation=()
+
+/apps.json
+  Cache-Control: no-store, no-cache, must-revalidate
+  CDN-Cache-Control: no-store
+
+/assets/apps/*
+  Cache-Control: public, max-age=0, must-revalidate
+  CDN-Cache-Control: no-store

@@ -84,7 +84,7 @@
       }
     ],
     "downloadNote": "Amazon listing opens Nexora Hub. Other store links will be for the full Nexora Launcher.",
-    "featureGraphic": "assets/apps/nexora-launcher-feature.webp",
+    "featureGraphic": "assets/apps/nexora-launcher-feature-v2.webp",
     "features": [
       "Adaptive App Arc",
       "Universal Search",
@@ -100,7 +100,7 @@
     "category": "REWARDS · ENTERTAINMENT",
     "description": "Earn QPoints through offers and surveys, explore movies and dramas, watch eligible rewarded videos, and connect your rewards account with Nexora.",
     "icon": "assets/apps/quantum-rewards-icon.webp",
-    "featureGraphic": "assets/apps/quantum-rewards-feature.webp",
+    "featureGraphic": "assets/apps/quantum-rewards-feature-v2.webp",
     "status": "Coming Soon",
     "features": [
       "Offerwalls & Surveys",
