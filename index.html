@@ -5,7 +5,6 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-```
 <meta name="description" content="Quantum Tools — innovative AI, productivity, music and utility applications for Android.">
 <meta name="theme-color" content="#070b14">
 
@@ -499,6 +498,24 @@
         border-radius: 18px;
     }
 
+    .app-feature-wrap {
+        margin-top: 18px;
+        width: 100%;
+        aspect-ratio: 2 / 1;
+        overflow: hidden;
+        border: 1px solid rgba(148, 163, 184, 0.16);
+        border-radius: 15px;
+        background: rgba(255, 255, 255, 0.025);
+        box-shadow: 0 12px 32px rgba(0, 0, 0, 0.24);
+    }
+
+    .app-feature-graphic {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
     .status {
         display: inline-flex;
         align-items: center;
@@ -888,13 +905,11 @@
         }
     }
 </style>
-```
 
 </head>
 
 <body>
 
-```
 <!-- =========================================================
      NAVIGATION
 ========================================================= -->
@@ -1327,7 +1342,6 @@
     </div>
 
 </footer>
-```
 
 
 <script id="NEXORA_SHARED_APP_CATALOG">
@@ -1382,6 +1396,17 @@
             top.appendChild(status);
             card.appendChild(top);
 
+            if (typeof app.featureGraphic === 'string' && app.featureGraphic.trim()) {
+                const graphicWrap = makeElement('div', 'app-feature-wrap');
+                const graphic = makeElement('img', 'app-feature-graphic');
+                graphic.src = new URL(app.featureGraphic, window.location.href).href;
+                graphic.alt = app.name + ' feature graphic';
+                graphic.loading = 'lazy';
+                graphic.decoding = 'async';
+                graphicWrap.appendChild(graphic);
+                card.appendChild(graphicWrap);
+            }
+
             const info = makeElement('div', 'app-info');
             info.appendChild(makeElement('h3', 'app-title', app.name));
             if (app.category) info.appendChild(makeElement('span', 'app-category', app.category));
@@ -1423,6 +1448,10 @@
                 storeButtons.appendChild(makeElement('span', 'disabled-label', 'Store links will appear here when published.'));
             }
             download.appendChild(storeButtons);
+
+            if (typeof app.downloadNote === 'string' && app.downloadNote.trim()) {
+                download.appendChild(makeElement('span', 'disabled-label', app.downloadNote));
+            }
             card.appendChild(download);
             return card;
         });

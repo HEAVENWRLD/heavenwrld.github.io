@@ -58,5 +58,75 @@
         "note": "Not available yet"
       }
     ]
+  },
+  {
+    "id": "nexora-launcher",
+    "name": "Nexora Launcher",
+    "category": "PERSONALIZATION · ANDROID",
+    "description": "A customizable Android launcher with an adaptive app arc, universal search, a device Command Centre, dynamic wallpapers and themes, Dual Apps, Private Space, and NEXORA Keyboard.",
+    "icon": "assets/apps/nexora-launcher-icon.webp",
+    "featureGraphic": "assets/apps/nexora-launcher-feature.webp",
+    "status": "Coming Soon",
+    "features": [
+      "Adaptive App Arc",
+      "Universal Search",
+      "Device Command Centre",
+      "Dual Apps & Private Space",
+      "Dynamic Themes",
+      "NEXORA Keyboard"
+    ],
+    "stores": [
+      {
+        "name": "Google Play",
+        "available": false,
+        "note": "Official store link pending"
+      },
+      {
+        "name": "Amazon",
+        "available": false,
+        "note": "Official store link pending"
+      },
+      {
+        "name": "APK",
+        "available": false,
+        "note": "Official download link pending"
+      }
+    ],
+    "downloadNote": "Official download links will be added once the store listings are live."
+  },
+  {
+    "id": "quantum-rewards",
+    "name": "Quantum Rewards",
+    "category": "REWARDS · ENTERTAINMENT",
+    "description": "Earn QPoints through offers and surveys, explore movies and dramas, watch eligible rewarded videos, and connect your rewards account with Nexora.",
+    "icon": "assets/apps/quantum-rewards-icon.webp",
+    "featureGraphic": "assets/apps/quantum-rewards-feature.webp",
+    "status": "Coming Soon",
+    "features": [
+      "Offerwalls & Surveys",
+      "Movies & Dramas",
+      "Rewarded Videos",
+      "+3 QPoints Bonus",
+      "QPoints Wallet",
+      "Nexora Account"
+    ],
+    "stores": [
+      {
+        "name": "Google Play",
+        "available": false,
+        "note": "Official store link pending"
+      },
+      {
+        "name": "Amazon",
+        "available": false,
+        "note": "Official store link pending"
+      },
+      {
+        "name": "APK",
+        "available": false,
+        "note": "Official download link pending"
+      }
+    ],
+    "downloadNote": "Official download links will be added once the store listings are live."
   }
 ]
