@@ -61,16 +61,16 @@
   },
   {
     "id": "nexora-launcher",
-    "name": "Nexora Hub",
-    "category": "NEXORA ECOSYSTEM · ANDROID",
-    "description": "The central Nexora Hub for accessing the Nexora ecosystem. This Amazon release is the Hub app, not the full Nexora Launcher.",
+    "name": "Nexora Launcher",
+    "category": "PERSONALIZATION · ANDROID",
+    "description": "A customizable Android launcher with an adaptive app arc, universal search, a device Command Centre, dynamic wallpapers and themes, Dual Apps, Private Space, and NEXORA Keyboard.",
     "icon": "assets/apps/nexora-launcher-icon.webp",
     "status": "Available",
     "stores": [
       {
         "name": "Google Play",
         "available": false,
-        "note": "Not available yet"
+        "note": "Official store link pending"
       },
       {
         "name": "Amazon",
@@ -83,7 +83,16 @@
         "note": "Official APK download link pending"
       }
     ],
-    "downloadNote": "The Amazon listing is for Nexora Hub, not the full Nexora Launcher."
+    "downloadNote": "Amazon listing opens Nexora Hub. Other store links will be for the full Nexora Launcher.",
+    "featureGraphic": "assets/apps/nexora-launcher-feature.webp",
+    "features": [
+      "Adaptive App Arc",
+      "Universal Search",
+      "Device Command Centre",
+      "Dual Apps & Private Space",
+      "Dynamic Themes",
+      "NEXORA Keyboard"
+    ]
   },
   {
     "id": "quantum-rewards",
